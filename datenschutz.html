@@ -8,8 +8,8 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#0e2f45">
   <title>Datenschutz – Chancenbucht</title>
-  <link rel="stylesheet" href="css/tokens.css?v=32">
-  <link rel="stylesheet" href="css/chancenbucht.css?v=32">
+  <link rel="stylesheet" href="css/tokens.css?v=33">
+  <link rel="stylesheet" href="css/chancenbucht.css?v=33">
 </head>
 <body class="text-seite">
   <main class="seite">
@@ -42,8 +42,9 @@
         <li>der Vorname</li>
         <li>ein achtstelliger Zugangscode, der die Anmeldung ersetzt</li>
         <li>der Zeitpunkt, an dem die Lehrkraft den Zugang freigeschaltet hat</li>
+        <li>welche Lernplattformen die Lehrkraft für das Kind einzeln gesperrt hat</li>
       </ul>
-      <p>Die Chancenbucht liest daraus den Vornamen, um das Kind zu begrüßen, und ob es ein Testzugang der Lehrkraft ist. Sie ändert an diesem Konto nichts. Es werden keine Nachnamen, Geburtsdaten, Anschriften, Telefonnummern oder E-Mail-Adressen der Kinder erhoben. Für die Anmeldung legt die Seite im Hintergrund ein Konto an, dessen Kennung nur aus dem Zugangscode besteht.</p>
+      <p>Die Chancenbucht liest daraus den Vornamen, um das Kind zu begrüßen, ob es ein Testzugang der Lehrkraft ist und ob die Lehrkraft die Chancenbucht für dieses Kind gesperrt hat. Sie ändert an diesem Konto nichts. Es werden keine Nachnamen, Geburtsdaten, Anschriften, Telefonnummern oder E-Mail-Adressen der Kinder erhoben. Für die Anmeldung legt die Seite im Hintergrund ein Konto an, dessen Kennung nur aus dem Zugangscode besteht.</p>
       <p>Nach der Anmeldung fragt die Chancenbucht außerdem in der Datenbank nach, ob die Lehrkraft sie für die Klasse freigegeben hat. Dieses Dokument enthält keine Daten von Kindern.</p>
 
       <h3>Der Stand in der Chancenbucht</h3>
@@ -60,7 +61,7 @@
       <p>Hat ein Kind genug Stempel, kann es im Logbuch eine Urkunde erstellen. Die Urkunde wird als PDF auf dem Gerät erzeugt. Sie enthält den Vornamen, das Datum und die Stempel. Sie wird nicht gespeichert und an keinen Server gesendet. Wird sie über das Teilen-Menü des Geräts weitergegeben, gelten die Bedingungen des gewählten Dienstes.</p>
 
       <h3>Protokoll der Lehrkräfte</h3>
-      <p>Im gemeinsamen Konto führen die Lehrkräfte ein Protokoll über Vorgänge mit Kinderdaten, auch für diese Plattform: Löschen, Zurücksetzen, Auskunft, Sichern und Zurückspielen der Datenbank, Sperren und Freischalten von Zugängen, Änderungen der Freigaben der Plattformen und der Testzugänge sowie erfasste Datenpannen. Ein Eintrag enthält den Zeitpunkt, den Vorgang, die Codes der betroffenen Kinder (ohne Namen), die betroffenen Plattformen, die Zahl der gelöschten oder geschriebenen Datensätze und die Anmeldeadresse der Lehrkraft, die gehandelt hat. Bei einer erfassten Datenpanne kommen das Datum, eine kurze Beschreibung und die Maßnahmen dazu. Lernstände oder andere Inhalte stehen nicht darin. Wie lange das Protokoll bleibt, steht unter 7.</p>
+      <p>Im gemeinsamen Konto führen die Lehrkräfte ein Protokoll über Vorgänge mit Kinderdaten, auch für diese Plattform: Löschen, Zurücksetzen, Auskunft, Sichern und Zurückspielen der Datenbank, Sperren und Freischalten von Zugängen, Änderungen der Freigaben der Plattformen (für die Klasse oder einzelne Kinder) und der Testzugänge sowie erfasste Datenpannen. Ein Eintrag enthält den Zeitpunkt, den Vorgang, die Codes der betroffenen Kinder (ohne Namen), die betroffenen Plattformen, die Zahl der gelöschten oder geschriebenen Datensätze und die Anmeldeadresse der Lehrkraft, die gehandelt hat. Bei einer erfassten Datenpanne kommen das Datum, eine kurze Beschreibung und die Maßnahmen dazu. Lernstände oder andere Inhalte stehen nicht darin. Wie lange das Protokoll bleibt, steht unter 7.</p>
 
       <h3>Technisch notwendige Daten</h3>
       <p>Beim Aufruf der Seite verarbeiten die eingesetzten Anbieter, wie bei jeder Webseite, Verbindungsdaten einschließlich der IP-Adresse. Der Verantwortliche wertet diese Daten nicht aus. Es sind keine Zugriffsstatistik und keine Analysewerkzeuge eingebunden.</p>
@@ -91,6 +92,7 @@
         <li>die Anmeldung, damit das Kind beim nächsten Öffnen nicht erneut den Code eintippen muss</li>
         <li>einen Zwischenspeicher der Datenbank (Firebase), der zuletzt geladene Daten des Kindes für Zeiten ohne Internet bereithält</li>
         <li>einen Vermerk, wenn eine Abmeldung ohne Internetverbindung noch abzuschließen ist. Er enthält keinen Code und keinen Namen.</li>
+        <li>einen Vermerk, wenn die Lehrkraft die Chancenbucht für das Kind gesperrt hat, damit die Sperre auch ohne Internet gilt. Er enthält keinen Code und keinen Namen und wird gelöscht, sobald die Sperre aufgehoben ist und das Kind sich mit Internet anmeldet.</li>
       </ul>
       <p>Diese Speicherung ist für den ausdrücklich gewünschten Dienst unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Eine Einwilligung ist dafür nicht nötig. Es werden keine Cookies zu Werbe- oder Analysezwecken gesetzt. Die Seite bittet den Browser außerdem, die Daten nicht von selbst zu löschen. Ob er das tut, entscheidet der Browser.</p>
       <p><b>Geteilte Geräte:</b> Mit „Abmelden“ endet die Anmeldung. Der Stand des Kindes bleibt aber im Browser dieses Geräts liegen, damit es dort auch ohne Internet weitermachen kann. Angezeigt wird er nur nach Eingabe des Codes. Wer ein Gerät weitergibt, kann die Daten der Seite in den Einstellungen des Browsers löschen (Websitedaten).</p>
